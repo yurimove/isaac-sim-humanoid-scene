@@ -23,7 +23,6 @@ The scene demonstrates:
 
 - humanoid_scene.usd
 - demo.mp4
-- screenshots
 
 ## Software
 
